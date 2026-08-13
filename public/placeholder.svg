@@ -1,0 +1,6 @@
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1000" fill="#E5E7EB"/>
+  <circle cx="400" cy="430" r="180" fill="#D1D5DB"/>
+  <path d="M145 850C180 695 285 620 400 620C515 620 620 695 655 850H145Z" fill="#9CA3AF"/>
+  <text x="400" y="930" text-anchor="middle" fill="#6B7280" font-family="Arial, sans-serif" font-size="28">Quoc Check</text>
+</svg>
